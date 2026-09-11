@@ -1,1 +1,1 @@
-exports.normalizeSettlement = input => input.value;
+exports.normalizeSettlement = input => input.amount;
